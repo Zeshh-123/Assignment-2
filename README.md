@@ -54,5 +54,6 @@ Server running on http://localhost:3001
 
   Send a POST request with JSON (for example, from the app or Postman).  
   The server will **print the order details to the terminal**, simulating a manager receiving the order.
-
+![Untitled](https://github.com/user-attachments/assets/4f1a7ab2-e070-458c-b462-20578cbbda54)
+Scan this QR to exprience the APP
 
