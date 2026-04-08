@@ -55,7 +55,4 @@ Server running on http://localhost:3001
   Send a POST request with JSON (for example, from the app or Postman).  
   The server will **print the order details to the terminal**, simulating a manager receiving the order.
 
-### 4. Optional: run the React Native app
-<img width="450" height="450" alt="qrcode_snack expo dev" src="https://github.com/user-attachments/assets/8153548c-0b23-4d44-8530-0e6ba7bcd18d" />
 
-Scan this Qr to experience the App
