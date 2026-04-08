@@ -56,11 +56,6 @@ Server running on http://localhost:3001
   The server will **print the order details to the terminal**, simulating a manager receiving the order.
 
 ### 4. Optional: run the React Native app
+<img width="450" height="450" alt="qrcode_snack expo dev" src="https://github.com/user-attachments/assets/8153548c-0b23-4d44-8530-0e6ba7bcd18d" />
 
-If you also want to run the mobile app UI:
-
-```bash
-npx expo start
-```
-
-Then open the app in Expo Go, an emulator, or the web browser as instructed in the Expo CLI output.
+Scan this Qr to experience the App
